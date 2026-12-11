@@ -1,0 +1,46 @@
+# Group members shown on the homepage.
+# level: e.g. PhD, MEng, MSc (leave empty if not applicable)
+# link: personal website or LinkedIn URL (leave empty for no link)
+# image: headshot filename in assets/img/ (leave empty for no photo)
+
+- name: Ali Rabie
+  level: MEng
+  project: Adder Synthesis
+  link: https://www.linkedin.com/in/ali-r5/
+  image: ali_rabie.png
+
+- name: Luke Scully
+  level: MEng
+  project: Multiplier Synthesis
+  link: https://www.linkedin.com/in/luke-scully-665a86327/
+  image: luke_scully.png
+
+- name: Kayvan Faghani
+  level: MEng
+  project: HardCaml Compiler
+  link: https://www.linkedin.com/in/kayvanfaghani/
+  image: kayvan_faghani.png
+
+- name: Peter Chen
+  level: MEng
+  project: P3109 Hardware
+  link:
+  image: peter_chen.png
+
+- name: Phoebe Chan
+  level: MSc
+  project: Synthesis Visualiser
+  link: https://www.linkedin.com/in/phoebe-chan-a6536b344/
+  image: phoebe_chan.png
+
+- name: Tom Penner
+  level: MSc
+  project: Synthesis Verification
+  link: https://www.linkedin.com/in/thomas-penner-378b70323/
+  image: tom_penner.png
+
+- name: Gabriel Ghrayeb
+  level: MSc
+  project: Synthesis Competition
+  link: https://www.linkedin.com/in/gabriel-ghrayeb/
+  image: gabriel_ghrayeb.png

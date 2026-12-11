@@ -858,3 +858,27 @@ pre {
     opacity: 1;
   }
 }
+
+// Group members grid (homepage)
+
+.group {
+  .group-member {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    a:hover { text-decoration: none; }
+  }
+  .group-photo {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    margin-bottom: 0.5rem;
+  }
+  .group-name {
+    font-weight: bold;
+  }
+  .group-level,
+  .group-project {
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+  }
+}

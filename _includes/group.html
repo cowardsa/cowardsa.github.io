@@ -1,0 +1,17 @@
+<div class="group">
+  <div class="row">
+    {% for member in site.data.group -%}
+    <div class="col-6 col-sm-3 group-member">
+      {% if member.link %}<a href="{{ member.link }}">{% endif %}
+      {%- if member.image %}
+        <img class="group-photo z-depth-1 rounded" src="{{ member.image | prepend: '/assets/img/' | relative_url }}" alt="{{ member.name }}" loading="lazy">
+      {%- endif %}
+        <div class="group-name">{{ member.name }}</div>
+      {%- if member.link %}</a>{% endif %}
+      {%- if member.level %}<div class="group-level">{{ member.level }}</div>{% endif %}
+      {%- if member.project %}<div class="group-project">{{ member.project }}</div>{% endif %}
+    </div>
+    {%- endfor %}
+  </div>
+  <p>Interested in joining? See <a href="{{ '/new-students/' | relative_url }}">new students</a>.</p>
+</div>

@@ -43,7 +43,7 @@ layout: default
           <!-- News -->
           {% if page.news -%}
             <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit;">news</a></h2>
-            {%- include news.html %}
+            {%- include news.html limit=5 %}
           {%- endif %}
 
           <!-- Latest posts -->
@@ -52,10 +52,10 @@ layout: default
             {%- include latest_posts.html %}
           {%- endif %}
 
-          <!-- Selected papers -->
-          {% if page.selected_papers -%}
-            <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">selected publications</a></h2>
-            {%- include selected_papers.html %}
+          <!-- Group -->
+          {% if page.group -%}
+            <h2><a href="{{ '/new-students/' | relative_url }}" style="color: inherit;">group</a></h2>
+            {%- include group.html %}
           {%- endif %}
 
           <!-- Social -->
