@@ -776,6 +776,28 @@ pre:active .copy, pre:focus .copy, pre:hover .copy {
   opacity: 1;
 }
 
+.group .group-member {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.group .group-member a:hover {
+  text-decoration: none;
+}
+.group .group-photo {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+}
+.group .group-name {
+  font-weight: bold;
+}
+.group .group-level,
+.group .group-project {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+}
+
 /*******************************************************************************
  * Style overrides for distill blog posts.
  ******************************************************************************/
