@@ -789,6 +789,14 @@ pre:active .copy, pre:focus .copy, pre:hover .copy {
   object-fit: cover;
   margin-bottom: 0.5rem;
 }
+.group .group-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--global-divider-color);
+  color: var(--global-bg-color);
+  font-size: 4rem;
+}
 .group .group-name {
   font-weight: bold;
 }
