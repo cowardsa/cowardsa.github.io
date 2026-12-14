@@ -5,6 +5,8 @@
       {% if member.link %}<a href="{{ member.link }}">{% endif %}
       {%- if member.image %}
         <img class="group-photo z-depth-1 rounded" src="{{ member.image | prepend: '/assets/img/' | relative_url }}" alt="{{ member.name }}" loading="lazy">
+      {%- else %}
+        <div class="group-photo group-placeholder z-depth-1 rounded"><i class="fas fa-user"></i></div>
       {%- endif %}
         <div class="group-name">{{ member.name }}</div>
       {%- if member.link %}</a>{% endif %}
